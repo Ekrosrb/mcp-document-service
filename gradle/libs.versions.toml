@@ -1,8 +1,9 @@
 [versions]
 java = "26"
-spring-boot = "4.1.2"
-spring-ai = "2.0.0"
-jackson = "3.2.4"
+spring-boot = "4.1.4"
+spring-ai = "2.0.4"
+jackson = "3.3.1"
+jackson2 = "2.21.10"
 logback = "1.6.6"
 slf4j = "2.0.20"
 lombok = "1.18.48"
@@ -10,6 +11,7 @@ mapstruct = "1.6.3"
 lombok-mapstruct-binding = "0.2.0"
 jtoon = "3.0.0"
 springdoc = "3.2.0"
+commons-lang3 = "3.18.0"
 cucumber = "8.0.4"
 json-unit = "6.4.0"
 
@@ -18,6 +20,7 @@ json-unit = "6.4.0"
 spring-boot-dependencies = { module = "org.springframework.boot:spring-boot-dependencies", version.ref = "spring-boot" }
 spring-ai-bom = { module = "org.springframework.ai:spring-ai-bom", version.ref = "spring-ai" }
 jackson-bom = { module = "tools.jackson:jackson-bom", version.ref = "jackson" }
+jackson2-bom = { module = "com.fasterxml.jackson:jackson-bom", version.ref = "jackson2" }
 cucumber-bom = { module = "io.cucumber:cucumber-bom", version.ref = "cucumber" }
 
 # Versions managed by the BOMs
@@ -50,6 +53,7 @@ lombok-mapstruct-binding = { module = "org.projectlombok:lombok-mapstruct-bindin
 jtoon = { module = "dev.toonformat:jtoon", version.ref = "jtoon" }
 springdoc-openapi-starter-webmvc-ui = { module = "org.springdoc:springdoc-openapi-starter-webmvc-ui", version.ref = "springdoc" }
 json-unit-assertj = { module = "net.javacrumbs.json-unit:json-unit-assertj", version.ref = "json-unit" }
+commons-lang3 = { module = "org.apache.commons:commons-lang3", version.ref = "commons-lang3" }
 
 [plugins]
 spring-boot = { id = "org.springframework.boot", version.ref = "spring-boot" }
